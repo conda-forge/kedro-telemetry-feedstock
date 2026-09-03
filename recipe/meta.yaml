@@ -1,13 +1,13 @@
 {% set name = "kedro-telemetry" %}
-{% set version = "0.8.0" %}
+{% set version = "0.9.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/kedro_telemetry-{{ version }}.tar.gz
-  sha256: f428005380d75c6796123c7c4dbc292635b6b514a61c53cb7508beccbd515162
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/kedro_telemetry-{{ version }}.tar.gz
+  sha256: 82cd16aae61b33ebc92f1d7202d1b333edb8abcc0985710b0552d1dc4d745f6a
 
 build:
   noarch: python
